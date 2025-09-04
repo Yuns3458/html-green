@@ -21,7 +21,10 @@
       text-align: center;
       font-family:sans-serif;
       font-size: 4.8rem;
+      margin: 0 0 20px;
     }
+
+  
     .stats-container{
       display: flex;
       justify-content: center;
@@ -36,44 +39,63 @@
     .stat-label{padding: 10px;font-size: 1.8rem  ;}
     .stat-value{font-size: 4rem;}
     h3{margin: 0;}
-    #stand{width: 75%;margin-left: 120px;}
-    h2{font-size: 3rem;}
-    .design-section img{width: 30%;height: auto;}
-    .text{margin-top:100px;gap: 0;}
-    p{margin: 8px;font-size: 20px;display: flex;}
-    span{width: 5px;}
-    .monitor-section{display:flex;justify-content:center;align-items:center;gap:10px;}
+    #stand{
+      width: 100%;
+      margin-left: 120px;
+    }
+    h2{font-size: 4rem; }
+    .design-section img{width: 35%;height: auto;}
+    .monitor-section{display:flex;justify-content:center;}
     .monitor-section img{width: 500px;padding: 150px;}
-    .monitor-section text{flex:1;}
     .product-image{display: flex;justify-content: center;margin: 0;}
     .monitor-image{margin-top:-250px;height: auto;}
-    .text-2{align-self: start;margin-left:100px;}
-    .yan-monitor-container{display: flex;gap:300px;height: 100%;justify-content: space-around;}
-    .design-section{display: flex;margin-left: 100px;}
+    .yan-monitor-container{display: flex;gap:180px;height: 100%;justify-content: space-around;}
+    .design-section{display: flex; flex-direction: row;}
     .monitor-container{display: flex;gap: 20px;}
-    .yan-monitor-container{
-      display: flex;
-      gap: 100px;
-      margin-bottom: 100px;
-       
-
-      }
-    .monitor-image img{width: 100%;height: auto;display: block;}
-    .monitor-image img{width: 100%;max-width: 500px;height: auto;}
-    .yan-mntr-png img{width:500px;display: block;margin-top: -500px;}
-    .monitor-usb-c{margin-top: 30px;}
-    .monitor-usb-c img{height: 215px;}
-    .titles{text-align: center;margin-top:100px;}
-    .titles h2{font-size: 4rem;margin: 20px;text-align: center;}
+    .monitor-image img{width: 80%;height: 80%;display: block; margin-top: -150px;}
+    .yan-mntr-png img{width:550px;display: block;margin-top: -300px;}
+    .monitor-usb-c{margin-top: 30px; height: 500px;}
+    .monitor-usb-c img{height: 270px;}
     .logo-photo{display: flex;flex-direction: row-reverse;gap: 180px;align-items: center;margin-top: 100px;}
     .logo-photo img{width: auto;height: auto;}
     #logo{width: 300px;height: 180px;}
     #spotify{width: 600px;}
-    .titles2{text-align: center;margin-top: 200px;}
-    .son-div{gap: 100px;display: flex;}
+    .son-div{gap: 100px;display: flex; margin-top: 60px;}
     .green-logo-container{margin-top: 200px;}
+   .line{
+  display: block; 
+  margin-bottom: 0.5rem;
+  font-size: 25px;
+   }
+.product-text{
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
 
-    
+.design-text{
+  display: flex;
+  flex-direction: column;
+  height: 10vh;
+  width: 100%;
+}
+
+.dikey-container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center ;
+}
+.monitor-usb-text h2{
+  text-align: center;
+}
+.son-div-title{
+  margin-top: 100px;
+  
+}
+.dikey-container p{
+  margin-top: 150px;
+}
+
   </style>
 </head>
 <body>
@@ -94,33 +116,39 @@
       </div>
     </div>
     <div class="product-image"><img src="greenpcphoto2.jpg"  id="stand"></div>
-    <div class="text ">
-      <p>Green AIO <span></span><b> 21.5" VA panel</b>, 3000:1 kontrast oranıyla derin siyahlar ve parlak vurguları sahneye taşırken <span></span><b>%92</b>'nin </p>
-      <p>üzerindeki ekran-gövde oranı cihazı adeta çerçevesiz kılıyor⎯görünürde  20" boyutunda, elde tutulacak kadar zarif ve </p>
-      <p>kompakt.<span></span> <b>1920 x 1080 FHD çözünürlük</b><span></span> ve <span></span><b> optimize edilmiş geniş renk gamı</b><span></span> sayesinde, izlediğiniz her kare en ince </p>
-      <p>detayına kadar <span></span><b>canlı ve keskin</b><span></span> görünüyor.</p>
+    <div class="product-text">
+      <p>
+      <span class="line">Green AIO <b>21.5" VA panel</b>, 3000:1 kontrast oranıyla derin siyahlar ve parlak vurguları sahneye taşırken <b>%92'nin</b> </span>
+      <span class="line">üzerindeki ekran-gövde oranı cihazı adeta çerçevesiz kılıyor⎯görünürde  20" boyutunda, elde tutulacak kadar zarif ve</span>
+      <span class="line">kompakt. <b>1920 x 1080 FHD çözünürlük</b> ve <b> optimize edilmiş geniş renk gamı </b>sayesinde, izlediğiniz her kare en ince </span>
+      <span class="line">detayına kadar <b>canlı ve keskin </b>görünüyor.</span>
       <br>
-      <p><b>Müşterilerimizin dikkatine:</b></p>
-      <p>Ürünümüz kutu üzerinde 22" lanse edilmiş olsa da 21.65"e tekabül etmektedir.</p>
+      <span class="line"><b>Müşterilerimizin dikkatine:</b></span>
+      <span class="line">Ürünümüz kutu üzerinde 22" lanse edilmiş olsa da 21.65"e tekabül etmektedir.</span>
+      </p>
     </div>
     <div class="design-section">
       <img src="./tasarim.jpg" class="image" alt="Görsel">
-      <div class="text">
-        <h2>Göz Alıcı ve Kompakt Tasarım</h2>
-        <p>Bu serinin kasası yalnızca <span></span> <b>62 mm</b><span></span> kalınlığında ve aynı sınıftaki standart bir monitör<br></p>
-        <p>kadar yer kaplıyor. Böylece kalabalık masalarda ya da dar alanlarda kullanmanız</p>
-        <p>kolya hale geliyor. Ayrıca tabandaki son derece dayanıklı metal menteşe, ekranı</p>
-        <p>yaklaşık 25°'lik bir aralıkta zahmetsizce eğip ayarlamanıza imkân tanıyor.</p>
+      <div class="design-text">
+        <p>
+          <h2>Göz Alıcı ve Kompakt Tasarım</h2>
+        <span class="line">Bu serinin kasası yalnızca <b>62 mm </b>kalınlığında ve aynı sınıftaki standart bir monitör.</span>
+        <span class="line">kadar yer kaplıyor. Böylece kalabalık masalarda ya da dar alanlarda kullanmanız</span>
+        <span class="line">kolay hale geliyor. Ayrıca tabandaki son derece dayanıklı metal menteşe, ekranı</span>
+        <span class="line">yaklaşık 25°'lik bir aralıkta zahmetsizce eğip ayarlamanıza imkân tanıyor.</span>
+      </p>
       </div>
     </div>
     <div class="monitor-section">
-      <div class="text text-2">
-        <h2>İncelik ve Esneklik</h2>
-        <p>Bu senin bilgisayar kasasında, arka panele eklenen</p>
-        <p>kavisle ürünün çekiciliği arttırıldı.<span></span><b>Metal Taban</b><span></span> ise</p>
-        <p>sadece estetik bir dokunuş sunmakta kalmıyor; aynı</p>
-        <p>zamanda cihazın dengede kalmasını sağlayarak</p>
-        <p><b>farklı açılarda</b><span></span> duruşunu destekliyor. </p>
+      <div class="monitor-text">
+        <p>
+          <h2>İncelik ve Esneklik</h2>
+          <span class="line">Bu serinin bilgisayar kasasında, arka panele eklenen</span>
+          <span class="line">kavisle ürünün çekiciliği arttırıldı. <b>Metal Taban</b> ise</span>
+          <span class="line">sadece estetik bir dokunuş sunmakta kalmıyor; aynı</span>
+          <span class="line">zamanda cihazın dengede kalmasını sağlayarak</span>
+          <span class="line"><b>farklı açılarda</b> duruşunu destekliyor.</span>
+        </p>
       </div>
       <div class="monitor-image">
         <img src="./monitorpng.jpg" height="80%" alt="Görsel">
@@ -128,58 +156,65 @@
     </div>
     <div class="yan-monitor-container">
       <div class="yan-mntr-png"><img src="yan-monitor.png"></div>
-      <div class="text3">
-        <h2>Dikey Kullanım</h2>
-        <p>Dikey kullanım sayesinde ekranınızı</p>
-        <p>ihtiyaçlarınıza göre yeniden konumlanabilir,</p>
-        <p>özellikle uzun belgeler, kod yazımı, dikey video</p>
-        <p>düzenleme ve sosyal medya içerik yönetimi gibi</p>
-        <p>görevlerde çok daha verimli bir çalışma alanı elde</p>
-        <p>edebilirsiniz.</p>
+      <div>
+        <p>
+          <h2>Dikey Kullanım</h2>
+         <span class="line">Dikey kullanım sayesinde ekranınızı</span>
+         <span class="line">ihtiyaçlarınıza göre yeniden konumlanabilir,</span>
+         <span class="line">özellikle uzun belgeler, kod yazımı, dikey video</span>
+         <span class="line">düzenleme ve sosyal medya içerik yönetimi gibi</span>
+         <span class="line">görevlerde çok daha verimli bir çalışma alanı elde</span>
+        <span class="line">edebilirsiniz.</span>
+    </p>
       </div>
     </div>
-    <div class="">
-      <h1 class="bigger-h1">Bağlanmak çok kolay!</h1>
-      <p>Mordern bir çalışma alanı için gereken tüm bağlantı seçeneklerini tek bir kompakt gövdede sunuyor.</p>
-      <p><b>USB 3.2, USB 2.0, HDMI</b> <span></span>çıkışı ve <span></span><b>kulaklık-mikrofon girişleri</b><span></span>sayesinde ister <span></span><b>harici mönitör</b><span></span>bağlayın, ister depolama</p>
-      <p>cihazınızı takın, tüm aksesuarlanızla uyum sağlar. <b>Yüksek hızlı veri aktarımı, çoklu ekran desteği</b><span></span> ve <span></span><b>çevre</b></p>
-      <p><b>birimleriyle</b><span></span> kusursuz entegrasyon sayesinde işiniz de eğlenceniz de kesintisiz devam eder.</p>
+    <div class="dikey-container">
+      <p>
+        <h1>Bağlanmak çok kolay!</h1>
+         <span class="line">Mordern bir çalışma alanı için gereken tüm bağlantı seçeneklerini tek bir kompakt gövdede sunuyor.</span>
+         <span class="line"><b>USB 3.2, USB 2.0, HDMI</b> çıkışı ve <b>kulaklık-mikrofon girişleri</b> sayesinde ister <b>harici mönitör</b> bağlayın, ister depolama</span>
+         <span class="line">cihazınızı takın, tüm aksesuarlanızla uyum sağlar. <b>Yüksek hızlı veri aktarımı, çoklu ekran desteği</b> ve <b>çevre</b></span>
+         <span class="line"><b>birimleriyle</b> kusursuz entegrasyon sayesinde işiniz de eğlenceniz de kesintisiz devam eder.</span>
+        </p>
     </div>
     <div class="monitor-usb-c"><img src="monitor-usb.png"></div>
-    <div class="titles">
-      <h2>Wi-fi 6 ve Bluetooth 5.2 ile Yeni Nesil</h2>
-      <h2>Kablosuz Bağlantı </h2>
-      <br>
-      <p>Intel Wi-Fi 6 AX201 modülü sayesinde en güncel kablosuz bağlantı teknolojileriyle donatıldı. Hem 2.4 GHz hem de</p>
-      <p>5 GHz frekanslarını destekleyen Wi-Fi 6 (802.11ax) ile 1200 Mbps’ye kadar yüksek hız, ultra düşük gecikme ve</p>
-      <p>kararlı bağlantı deneyimi sunar.</p>
-      <br>
-      <p>Bluetooth 5.2 desteği sayesinde kablosuz kulaklık, klavye, mouse ve diğer çevre birimleriyle daha geniş kapsama </p>
-      <p>alanı ve daha düşük enerji tüketimi sağlar.</p>
-      <br>
-      <p>Wireless Display (kablosuz ekran yansıtma), MU-MIMO ve OFDMA teknolojileri ile aynı anda birden fazla cihaza </p>
-      <p>verimli veri aktarımı mümkün hale gelir. Üstelik tüm bunlar, üst düzey veri güvenliği ile desteklenir.</p>
+    <div class="monitor-usb-text">
+      <p>
+        <h2>Wi-fi 6 ve Bluetooth 5.2 ile Yeni Nesil</h2>
+        <h2>Kablosuz Bağlantı </h2>
+       <span class="line">Intel Wi-Fi 6 AX201 modülü sayesinde en güncel kablosuz bağlantı teknolojileriyle donatıldı. Hem 2.4 GHz hem de</span>
+       <span class="line">5 GHz frekanslarını destekleyen Wi-Fi 6 (802.11ax) ile 1200 Mbps’ye kadar yüksek hız, ultra düşük gecikme ve</span>
+       <span class="line">kararlı bağlantı deneyimi sunar.</span>
+       <br>
+       <span class="line">Bluetooth 5.2 desteği sayesinde kablosuz kulaklık, klavye, mouse ve diğer çevre birimleriyle daha geniş kapsama </span>
+       <span class="line">alanı ve daha düşük enerji tüketimi sağlar.</span>
+       <br>
+       <span class="line">Wireless Display (kablosuz ekran yansıtma), MU-MIMO ve OFDMA teknolojileri ile aynı anda birden fazla cihaza</span>
+       <span class="line">verimli veri aktarımı mümkün hale gelir. Üstelik tüm bunlar, üst düzey veri güvenliği ile desteklenir.</span>
+      </p>
     </div>
     <div class="logo-photo">
       <img src="spotify-monitor.png" id="spotify">
       <img src="logo.png" id="logo">
     </div>
-    <div class="titles2">
-      <h2>3W Gücünde Stereo Hoparlörle</h2>
-      <h2>Net ve Güçlü Ses</h2>
+      <div>
+     <h1 class="son-div-title">3W Gücünde Stereo Hoparlörle</h1>
+     <h1>Net ve Güçlü Ses</h1>
     </div>
     <div class="son-div">
+     
       <div>
-        <p>2 × 3W RMS çıkış gücüne sahip stereo </p>
-        <p>hoparlörlerle donatılmıştır. Entegre akıllı </p>
-        <p>amplifikatör sayesinde, ses seviyesi ne kadar</p>
-        <p> yükseltilirse yükseltilsin; bozulma, cızırtı veya</p>
-        <p> parazit olmadan temiz ve kristal netliğinde bir</p>
-        <p>ses deneyimi sunar.</p>
+        
+        <span class="line">2 × 3W RMS çıkış gücüne sahip stereo</span>
+        <span class="line">hoparlörlerle donatılmıştır. Entegre akıllı</span>
+        <span class="line">amplifikatör sayesinde, ses seviyesi ne kadar</span>
+        <span class="line">yükseltilirse yükseltilsin; bozulma, cızırtı veya</span>
+        <span class="line">parazit olmadan temiz ve kristal netliğinde bir</span>
+        <span class="line">ses deneyimi sunar.</span>
         <br>
-        <p>Film izlerken ve müzik dinlerken her tonun</p>
-        <p>berrak, canlı ve detaylı şekilde duyulması için</p>
-        <p>tasarlandı.</p>
+        <span class="line">Film izlerken ve müzik dinlerken her tonun</span>
+        <span class="line">berrak, canlı ve detaylı şekilde duyulması için</span>
+        <span class="line">tasarlandı.</span>
       </div>
       <img src="arka-monitor.png">
     </div>
